@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Sandbox Grid - виджет на Canvas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <h1>Sandbox Grid: Разрушаемый мир</h1>
+  <p class="subtitle">Лабораторная работа 5. Вариант 24. Виджет на HTML5 Canvas</p>
+
+  <div class="layout">
+    <!-- Игровой холст -->
+    <canvas id="game" width="800" height="600"></canvas>
+
+    <!-- Панель показателей и кнопки сценариев -->
+    <div class="panel">
+      <h2>Показатели</h2>
+      <p>Позиция: <span id="position">0, 0</span></p>
+      <p>Дерево: <span id="wood">0</span></p>
+      <p>Камень: <span id="stone">0</span></p>
+      <p>Выбран блок: <span id="selected">дерево</span></p>
+      <p>Добыто: <span id="mined">0</span></p>
+      <p>Построено: <span id="placed">0</span></p>
+      <p>Добыча: <span id="progress">0%</span></p>
+
+      <h2>Сценарии</h2>
+      <button data-scenario="newWorld">Новый мир</button>
+      <button data-scenario="giveResources">Дать ресурсы</button>
+      <button data-scenario="showResults">Итоги игры</button>
+
+      <h2>Управление</h2>
+      <p>W A S D - ходить</p>
+      <p>ЛКМ (зажать) - добыть соседний блок</p>
+      <p>ПКМ - поставить выбранный блок</p>
+      <p>1 / 2 - выбрать дерево или камень</p>
+      <p>R - новая игра</p>
+      <p>Esc - итоги игры</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/widget.js"></script>
+</body>
+</html>

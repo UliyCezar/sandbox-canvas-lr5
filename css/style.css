@@ -1,0 +1,71 @@
+/* Тёмная тема */
+body {
+  margin: 0;
+  padding: 16px;
+  background: #1b1f24;
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 4px 0;
+  font-size: 26px;
+}
+
+.subtitle {
+  margin: 0 0 16px 0;
+  color: #a0a8b0;
+}
+
+/* Сетка: холст слева, панель справа */
+.layout {
+  display: grid;
+  grid-template-columns: 800px 240px;
+  gap: 16px;
+}
+
+canvas {
+  border: 2px solid #3a424c;
+  background: #101418;
+}
+
+.panel {
+  background: #252b33;
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin: 12px 0 6px 0;
+  color: #ffdc3c;
+}
+
+.panel p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.panel button {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 8px;
+  background: #3a6ea5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.panel button:hover {
+  background: #4a82bf;
+}
+
+/* На узком экране панель уходит под холст */
+@media (max-width: 1100px) {
+  .layout {
+    grid-template-columns: 800px;
+  }
+}
